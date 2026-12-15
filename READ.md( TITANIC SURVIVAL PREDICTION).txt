@@ -1,0 +1,107 @@
+# TITANIC SURVIVAL PREDICTION
+
+## Project Details
+- **Name:** THANU SRI V
+- **Organization:** Alfido Tech
+- **Project:** Titanic Survival Prediction
+- **Domain:** Machine Learning
+- **Algorithm:** Logistic Regression
+- **Language:** Python
+
+## 1. Introduction
+The Titanic Survival Prediction project is a Machine Learning project that predicts whether a passenger survived or did not survive the Titanic disaster based on passenger information.
+
+The project uses the Titanic dataset to train a Logistic Regression model.
+
+## 2. Objectives
+- To understand and analyse the Titanic dataset.
+- To perform data cleaning and preprocessing.
+- To visualize passenger survival information.
+- To build a Machine Learning model.
+- To predict passenger survival.
+- To evaluate model performance.
+
+## 3. Technologies Used
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Joblib
+
+## 4. Dataset Description
+The Titanic dataset contains passenger information.
+
+Important attributes include:
+- PassengerId
+- Survived
+- Pclass
+- Name
+- Sex
+- Age
+- SibSp
+- Parch
+- Ticket
+- Fare
+- Cabin
+- Embarked
+
+The target variable is Survived:
+- 0 – Not Survived
+- 1 – Survived
+
+## 5. Data Preprocessing
+The following preprocessing techniques were performed:
+- Checking missing values.
+- Handling missing data.
+- Removing unnecessary columns.
+- Converting categorical values into numerical values.
+- One-Hot Encoding.
+
+## 6. Exploratory Data Analysis
+The following visualizations were created:
+1. Survival Count Graph.
+2. Survival Based on Gender.
+3. Survival Based on Passenger Class.
+4. Correlation Heatmap.
+
+These visualizations help understand the relationship between passenger details and survival.
+
+## 7. Model Development
+Logistic Regression was used to build the Machine Learning model.
+
+The dataset was divided into:
+- 80% Training Data.
+- 20% Testing Data.
+
+The model was trained using the training dataset and tested using the testing dataset.
+
+## 8. Model Evaluation
+The model was evaluated using:
+- Accuracy Score
+- Precision
+- Recall
+- F1 Score
+- Classification Report
+- Confusion Matrix
+
+## 9. Model Saving
+The trained Machine Learning model was saved using Joblib.
+
+File name:
+`titanic_survival_model.pkl`
+
+## 10. Expected Outcome
+The system predicts whether a passenger is likely to survive or not based on the given passenger information.
+
+## 11. Conclusion
+This project demonstrates the application of Machine Learning in predicting passenger survival using the Titanic dataset.
+
+By using Logistic Regression, data preprocessing, visualization and model evaluation, the project provides practical experience in developing a Machine Learning classification model.
+
+## 12. Author
+**THANU SRI V**
+
+**Alfido Tech – Machine Learning Internship**
